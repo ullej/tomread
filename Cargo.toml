@@ -1,0 +1,8 @@
+[package]
+name = "tomread"
+version = "0.1.0"
+edition = "2021"
+authors = ["Lotte Richter"]
+description = "Read keys from TOML files with type reporting"
+
+[dependencies]
