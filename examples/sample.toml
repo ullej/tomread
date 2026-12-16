@@ -1,0 +1,8 @@
+title = 'tomread demo'
+port = 8080
+debug = false
+tags = ['cli', 'toml']
+
+[package]
+name = 'tomread'
+edition = 2021
